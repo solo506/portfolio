@@ -206,13 +206,14 @@ npm start                         # in another terminal
 npm run test:e2e
 ```
 
-It checks 69 things: the public page at four viewports, all 14 sections and
+It checks 73 things: the public page at four viewports, all 14 sections and
 anchors, scroll reveal, the CV page, login redirect, wrong-password rejection,
-cookie flags, all 18 admin pages, create → draft-hidden → publish → edit →
-delete through the UI, image and CV upload plus malicious-file rejection,
-responsive admin, mobile sidebar, logout (including that it is POST-only),
-session invalidation, stored-XSS escaping, and that no unexpected 4xx/5xx or
-console errors occur.
+cookie flags, all 18 admin pages, sidebar integrity (all 19 sections present and
+fitting without scrolling), create → draft-hidden → publish → edit → delete
+through the UI, image and CV upload plus malicious-file rejection, responsive
+admin, mobile sidebar, logout (including that it is POST-only), session
+invalidation, stored-XSS escaping, and that no unexpected 4xx/5xx or console
+errors occur.
 
 Configuration via environment:
 

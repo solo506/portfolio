@@ -183,6 +183,24 @@ const record = (name, ok, detail = '') => {
     await page.goto(BASE + '/admin/p/projects', { waitUntil: 'networkidle' });
     await page.screenshot({ path: path.join(OUT, 'admin-projects-1440.png'), fullPage: true });
 
+    /* ---------------- sidebar integrity ---------------- */
+    // Regression guard: every nav item must be reachable, and the whole list
+    // must fit on a standard 1080p viewport without a forced scroll.
+    const navCheck = await page.evaluate(() => {
+        const nav = document.querySelector('.sidebar-nav');
+        const links = [...nav.querySelectorAll('a')];
+        return {
+            count: links.length,
+            labels: links.map((a) => a.textContent.trim()),
+            overflow: nav.scrollHeight - nav.clientHeight,
+            logoutIcon: Math.round(document.querySelector('.sidebar-foot button svg').getBoundingClientRect().height),
+        };
+    });
+    record('sidebar lists all 19 sections', navCheck.count === 19, `${navCheck.count} links`);
+    record('sidebar contains System group', navCheck.labels.some((l) => l === 'Activity Logs'), navCheck.labels.slice(-4).join(', '));
+    record('sidebar fits at 900px', navCheck.overflow <= 0, `overflow ${navCheck.overflow}px`);
+    record('logout icon is sized like an icon', navCheck.logoutIcon > 0 && navCheck.logoutIcon <= 20, `${navCheck.logoutIcon}px`);
+
     /* ---------------- CRUD through the real UI ---------------- */
     await page.goto(BASE + '/admin/p/projects/new', { waitUntil: 'networkidle' });
     await page.fill('#kicker', 'E2E / Test');

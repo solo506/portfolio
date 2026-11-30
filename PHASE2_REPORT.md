@@ -188,7 +188,7 @@ All technical verifications pass. The "Cinematic Cyberspace" visual direction ha
 **Phase 3 — CMS: COMPLETE.** The portfolio now runs on Express 5 + `node:sqlite`
 with a secure admin panel at `/admin`. The public design is unchanged. See
 `README.md` for setup, usage, deployment, and the security model, and run
-`npm run test:e2e` (69 checks) to verify it end to end.
+`npm run test:e2e` (73 checks) to verify it end to end.
 
 > This report describes the Phase 2 static build and is kept for its
 > accessibility, performance, and responsive findings. For anything about the
