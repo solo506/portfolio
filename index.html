@@ -1,387 +1,1306 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Roni Ahmed — Cybersecurity Professional, Penetration Tester, CTF Player & Bug Bounty Hunter based in Dhaka, Bangladesh. Specializing in web security, network security, and ethical hacking.">
-    <meta name="keywords" content="Roni Ahmed, cybersecurity, penetration tester, bug bounty hunter, CTF player, web security, ethical hacking, Dhaka, Bangladesh">
-    <meta name="author" content="Roni Ahmed">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#06080a">
+
+    <title>Rony Ahmed — Cybersecurity Specialist, Penetration Tester &amp; CTF Player</title>
+    <meta name="description" content="Rony Ahmed is a cybersecurity specialist in Dhaka, Bangladesh, focused on web application security, penetration testing, vulnerability research, and CTF challenges. Published CVE researcher and CTF player.">
+    <meta name="keywords" content="Rony Ahmed, cybersecurity, penetration tester, bug bounty, CTF player, web security, vulnerability research, CVE, Dhaka, Bangladesh">
+    <meta name="author" content="Rony Ahmed">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://portfolio-lovat-ten-11.vercel.app/">
+
+    <!-- Icons -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Roni Ahmed — Security Specialist | CTF Player | Pentester">
-    <meta property="og:description" content="Cybersecurity professional specializing in penetration testing, bug hunting, and web security.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="photo_2026-07-19_08-30-32.jpg">
+    <meta property="og:site_name" content="Rony Ahmed">
+    <meta property="og:title" content="Rony Ahmed — Cybersecurity Specialist, Penetration Tester &amp; CTF Player">
+    <meta property="og:description" content="Web application security, penetration testing, vulnerability research, and CTF work from Dhaka, Bangladesh. Published CVE researcher.">
+    <meta property="og:url" content="https://portfolio-lovat-ten-11.vercel.app/">
+    <meta property="og:image" content="https://portfolio-lovat-ten-11.vercel.app/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Rony Ahmed — Cybersecurity Specialist, Penetration Tester and CTF Player">
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Roni Ahmed — Security Specialist">
-    <meta name="twitter:description" content="Cybersecurity professional specializing in penetration testing, bug hunting, and web security.">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rony Ahmed — Cybersecurity Specialist, Penetration Tester &amp; CTF Player">
+    <meta name="twitter:description" content="Web application security, penetration testing, vulnerability research, and CTF work from Dhaka, Bangladesh.">
+    <meta name="twitter:image" content="https://portfolio-lovat-ten-11.vercel.app/og-image.jpg">
+    <meta name="twitter:image:alt" content="Rony Ahmed — Cybersecurity Specialist">
 
-    <title>Roni Ahmed — Security Specialist | CTF Player | Pentester</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Local fonts: Poppins for the editorial voice, JetBrains Mono for technical labels -->
+    <link rel="preload" href="assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/jetbrains-mono-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 
     <link rel="stylesheet" href="style.css">
+
+    <script>
+        document.documentElement.classList.remove('no-js');
+        document.documentElement.classList.add('js');
+    </script>
+    <noscript>
+        <style>
+            [data-reveal] { opacity: 1 !important; transform: none !important; }
+        </style>
+    </noscript>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://portfolio-lovat-ten-11.vercel.app/#website",
+                "url": "https://portfolio-lovat-ten-11.vercel.app/",
+                "name": "Rony Ahmed",
+                "description": "Cybersecurity portfolio of Rony Ahmed, a security specialist in Dhaka, Bangladesh."
+            },
+            {
+                "@type": "Person",
+                "@id": "https://portfolio-lovat-ten-11.vercel.app/#person",
+                "name": "Rony Ahmed",
+                "alternateName": "Roni Ahmed",
+                "url": "https://portfolio-lovat-ten-11.vercel.app/",
+                "image": "https://portfolio-lovat-ten-11.vercel.app/assets/images/roni-ahmed-960.jpg",
+                "jobTitle": "Cybersecurity Specialist",
+                "description": "Cybersecurity specialist focused on web application security, penetration testing, vulnerability research, and CTF challenges.",
+                "email": "roniahmed5558@gmail.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Dhaka",
+                    "addressCountry": "BD"
+                },
+                "sameAs": [
+                    "https://www.linkedin.com/in/ronyahmed-solox01",
+                    "https://github.com/solo506",
+                    "https://tryhackme.com/p/Solox01",
+                    "https://ctftime.org/team/372632",
+                    "https://ctf.osint.industries/users/10199"
+                ],
+                "knowsAbout": [
+                    "Web Application Security",
+                    "Penetration Testing",
+                    "Vulnerability Research",
+                    "Vulnerability Assessment",
+                    "Reconnaissance",
+                    "Burp Suite",
+                    "Nmap",
+                    "Nuclei",
+                    "Subfinder",
+                    "HTTPx",
+                    "Python",
+                    "JavaScript",
+                    "Linux",
+                    "Networking"
+                ],
+                "alumniOf": [
+                    { "@type": "EducationalOrganization", "name": "Borak Polytechnic Institute" },
+                    { "@type": "EducationalOrganization", "name": "City University" },
+                    { "@type": "EducationalOrganization", "name": "Dhamrai Harding School" }
+                ],
+                "award": [
+                    "CVE-2026-116471 — VulDB reporter credit",
+                    "CVE-2026-138430 — VulDB reporter credit",
+                    "CVE-2026-121509 — VulDB reporter credit"
+                ],
+                "hasCredential": [
+                    {
+                        "@type": "EducationalOccupationalCredential",
+                        "name": "Junior Penetration Tester",
+                        "credentialCategory": "certificate",
+                        "recognizedBy": { "@type": "Organization", "name": "TryHackMe" }
+                    },
+                    {
+                        "@type": "EducationalOccupationalCredential",
+                        "name": "Web Pentesting Essentials",
+                        "credentialCategory": "certificate"
+                    },
+                    {
+                        "@type": "EducationalOccupationalCredential",
+                        "name": "Be A White Hat Hacker and Pen Tester",
+                        "credentialCategory": "certificate",
+                        "recognizedBy": { "@type": "Organization", "name": "Eduonix Learning Solutions" }
+                    },
+                    {
+                        "@type": "EducationalOccupationalCredential",
+                        "name": "CRTA — Certified Red Team Analyst",
+                        "credentialCategory": "certification",
+                        "recognizedBy": { "@type": "Organization", "name": "CyberWarfare Labs" }
+                    }
+                ]
+            },
+            {
+                "@type": "ProfilePage",
+                "@id": "https://portfolio-lovat-ten-11.vercel.app/#webpage",
+                "url": "https://portfolio-lovat-ten-11.vercel.app/",
+                "name": "Rony Ahmed — Cybersecurity Specialist, Penetration Tester & CTF Player",
+                "isPartOf": { "@id": "https://portfolio-lovat-ten-11.vercel.app/#website" },
+                "about": { "@id": "https://portfolio-lovat-ten-11.vercel.app/#person" },
+                "mainEntity": { "@id": "https://portfolio-lovat-ten-11.vercel.app/#person" }
+            }
+        ]
+    }
+    </script>
 </head>
-<body>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">
-                <span class="logo-bracket">&lt;</span>RA<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+    <div class="load-bar" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="RA — Rony Ahmed, home">
+                <span class="brand-mark" aria-hidden="true"><span class="brand-bracket">&lt;</span>RA<span class="brand-slash">/</span><span class="brand-bracket">&gt;</span></span>
+                <span class="brand-status" aria-hidden="true"></span>
             </a>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span><span></span><span></span>
-            </button>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#certifications" class="nav-link">Certifications</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
 
-    <!-- ═══════════════════ HERO ═══════════════════ -->
-    <section class="hero" id="hero">
-        <div class="hero-particles" id="particles"></div>
-        <div class="hero-content">
-            <div class="hero-image-wrapper animate-on-scroll">
-                <div class="hero-image-glow"></div>
-                <img src="photo_2026-07-19_08-30-32.jpg" alt="Roni Ahmed" class="hero-image">
-            </div>
-            <h1 class="hero-name animate-on-scroll">
-                <span class="text-accent">$</span> Roni Ahmed
-            </h1>
-            <p class="hero-title animate-on-scroll">
-                <span class="typing-text">Security Specialist</span>
-                <span class="separator">|</span>
-                <span class="typing-text">CTF Player</span>
-                <span class="separator">|</span>
-                <span class="typing-text">Pentester</span>
-            </p>
-            <p class="hero-tagline animate-on-scroll">
-                Breaking systems to make them stronger. Securing the digital frontier, one vulnerability at a time.
-            </p>
-            <div class="hero-cta animate-on-scroll">
-                <a href="#contact" class="btn btn-primary">
-                    <span class="btn-icon">⟩</span> Get In Touch
-                </a>
-                <a href="#" class="btn btn-secondary" id="downloadResume">
-                    <span class="btn-icon">↓</span> Download Resume
-                </a>
-            </div>
-            <div class="hero-scroll-indicator">
-                <div class="scroll-arrow"></div>
-            </div>
-        </div>
-    </section>
+            <nav class="site-nav" aria-label="Primary">
+                <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navPanel" aria-label="Open navigation">
+                    <span></span><span></span><span></span>
+                </button>
 
-    <!-- ═══════════════════ ABOUT ═══════════════════ -->
-    <section class="section" id="about">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">
-                <span class="title-decorator">//</span> About Me
-            </h2>
-            <div class="about-content animate-on-scroll">
-                <div class="about-terminal">
-                    <div class="terminal-header">
-                        <span class="terminal-dot red"></span>
-                        <span class="terminal-dot yellow"></span>
-                        <span class="terminal-dot green"></span>
-                        <span class="terminal-title">roni@kali:~</span>
-                    </div>
-                    <div class="terminal-body">
-                        <p class="terminal-line">
-                            <span class="prompt">roni@kali:~$</span> cat about.txt
-                        </p>
-                        <p class="terminal-output">
-                            I am an aspiring cybersecurity professional with a strong interest in 
-                            cyber security and coding. I work on <span class="text-accent">bug hunting</span>, 
-                            <span class="text-accent">penetration testing</span>, and 
-                            <span class="text-accent">web security</span>, and I'm always eager to 
-                            learn new skills and work on practical projects.
-                        </p>
-                        <p class="terminal-line">
-                            <span class="prompt">roni@kali:~$</span> echo $LOCATION
-                        </p>
-                        <p class="terminal-output">
-                            <span class="text-accent">📍</span> Dhaka, Bangladesh
-                        </p>
-                        <p class="terminal-line">
-                            <span class="prompt">roni@kali:~$</span> <span class="cursor">█</span>
-                        </p>
+                <div class="nav-panel" id="navPanel">
+                    <ul class="nav-menu">
+                        <li><a class="nav-link" href="#about">About</a></li>
+                        <li><a class="nav-link" href="#skills">Skills</a></li>
+                        <li><a class="nav-link" href="#experience">Experience</a></li>
+                        <li><a class="nav-link" href="#projects">Projects</a></li>
+                        <li><a class="nav-link" href="#research">Research</a></li>
+                        <li><a class="nav-link" href="#bug-bounty">Bug Bounty</a></li>
+                        <li><a class="nav-link" href="#hall-of-fame">Hall of Fame</a></li>
+                        <li><a class="nav-link" href="#ctf">CTF</a></li>
+                        <li><a class="nav-link" href="#certifications">Certifications</a></li>
+                        <li><a class="nav-link" href="#education">Education</a></li>
+                        <li><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+
+                    <div class="nav-mobile-foot">
+                        <p class="nav-mobile-label">Direct</p>
+                        <a href="mailto:roniahmed5558@gmail.com">roniahmed5558@gmail.com</a>
+                        <a href="https://www.linkedin.com/in/ronyahmed-solox01" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                        <a href="https://github.com/solo506" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://tryhackme.com/p/Solox01" target="_blank" rel="noopener noreferrer">TryHackMe ↗</a>
+                        <a href="Rony-Ahmed-CV.pdf" download>Download CV ↓</a>
                     </div>
                 </div>
-                <div class="about-stats">
-                    <div class="stat-card animate-on-scroll">
-                        <div class="stat-icon">🛡️</div>
-                        <div class="stat-label">Focus Area</div>
-                        <div class="stat-value">Web Security</div>
+            </nav>
+
+            <a class="header-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+            <div class="hero-bg" aria-hidden="true">
+                <span class="hero-glow hero-glow--one"></span>
+                <span class="hero-glow hero-glow--two"></span>
+                <span class="hero-horizon"></span>
+                <span class="hero-coordinate">23.8103° N / 90.4125° E</span>
+                <div class="hero-portal" aria-hidden="true"></div>
+            </div>
+
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow hero-eyebrow" data-reveal>
+                        <span class="eyebrow-dot" aria-hidden="true"></span>
+                        Cybersecurity Specialist <span class="eyebrow-sep">/</span> Portfolio 2026
+                    </p>
+
+                    <h1 class="hero-title" id="hero-title" data-reveal data-delay="1">
+                        <span class="hero-line">Rony</span>
+                        <span class="hero-line hero-line--outline">Ahmed</span>
+                    </h1>
+
+                    <p class="hero-roles" data-reveal data-delay="2">
+                        <span>Cybersecurity Specialist</span>
+                        <span>Penetration Tester</span>
+                        <span>CTF Player</span>
+                        <span>Web Security Researcher</span>
+                    </p>
+
+                    <p class="hero-lead" data-reveal data-delay="3">
+                        I test web applications, document real vulnerabilities, and turn findings into
+                        practical security improvements. Based in Dhaka, Bangladesh.
+                    </p>
+
+                    <div class="hero-actions" data-reveal data-delay="4">
+                        <a class="btn btn-primary" href="#contact">
+                            Start a conversation
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                        <a class="btn btn-ghost" href="#about">
+                            Explore profile
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
                     </div>
-                    <div class="stat-card animate-on-scroll">
-                        <div class="stat-icon">🏴</div>
-                        <div class="stat-label">Activity</div>
-                        <div class="stat-value">CTF Player</div>
+
+                    <dl class="hero-meta" data-reveal data-delay="5">
+                        <div>
+                            <dt>Based in</dt>
+                            <dd>Dhaka, Bangladesh</dd>
+                        </div>
+                        <div>
+                            <dt>Focus</dt>
+                            <dd>Web Application Security</dd>
+                        </div>
+                        <div>
+                            <dt>Platforms</dt>
+                            <dd><a href="#platforms">TryHackMe · Hack The Box</a></dd>
+                        </div>
+                    </dl>
+
+                    <p class="hero-credit" data-reveal data-delay="5">
+                        <span class="badge-dot" aria-hidden="true"></span>
+                        Public CVE credits
+                        <a href="https://www.cve.org/CVERecord?id=CVE-2026-116471" target="_blank" rel="noopener noreferrer">CVE-2026-116471</a>
+                        <span class="hero-credit-sep" aria-hidden="true">·</span>
+                        <a href="https://www.cve.org/CVERecord?id=CVE-2026-138430" target="_blank" rel="noopener noreferrer">CVE-2026-138430</a>
+                        <span class="hero-credit-sep" aria-hidden="true">·</span>
+                        <a href="https://www.cve.org/CVERecord?id=CVE-2026-121509" target="_blank" rel="noopener noreferrer">CVE-2026-121509</a>
+                    </p>
+                </div>
+
+                <div class="hero-visual" data-reveal data-delay="2">
+                    <div class="portrait-frame" data-parallax data-speed="0.035">
+                        <div class="portrait-glow" aria-hidden="true"></div>
+                        <figure class="portrait">
+                            <picture>
+                                <source type="image/webp" srcset="assets/images/roni-ahmed-480.webp 480w, assets/images/roni-ahmed-960.webp 960w" sizes="(max-width: 760px) 78vw, (max-width: 1100px) 42vw, 420px">
+                                <img src="assets/images/roni-ahmed-480.jpg" srcset="assets/images/roni-ahmed-480.jpg 480w, assets/images/roni-ahmed-960.jpg 960w" sizes="(max-width: 760px) 78vw, (max-width: 1100px) 42vw, 420px" alt="Portrait of Rony Ahmed" width="480" height="462" fetchpriority="high" decoding="async">
+                            </picture>
+                            <figcaption>Profile / 01</figcaption>
+                        </figure>
+                        <div class="portrait-badge"><span class="badge-dot" aria-hidden="true"></span> Focus / Web Security</div>
+                        <span class="portrait-corner portrait-corner--tl" aria-hidden="true"></span>
+                        <span class="portrait-corner portrait-corner--br" aria-hidden="true"></span>
                     </div>
-                    <div class="stat-card animate-on-scroll">
-                        <div class="stat-icon">🎯</div>
-                        <div class="stat-label">Platforms</div>
-                        <div class="stat-value">TryHackMe · Hack The Box</div>
+                    <p class="hero-caption" aria-hidden="true">Dhaka / BD — 23.8103° N, 90.4125° E</p>
+                </div>
+            </div>
+
+            <div class="hero-portal" aria-hidden="true"></div>
+
+            <a class="scroll-cue" href="#about" aria-label="Scroll to explore the about section">
+                <span>Scroll to explore</span>
+                <span class="scroll-line" aria-hidden="true"></span>
+            </a>
+        </section>
+
+        <section class="section about" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">About</p>
+                    <h2 class="section-title" id="about-title">Curiosity, applied to <span class="text-accent">security.</span></h2>
+                    <p class="section-lead">I'm building a career in cybersecurity with a focus on web application security, penetration testing, and vulnerability research. I learn by testing real systems and documenting what I find.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-copy" data-reveal>
+                        <p>I'm a cybersecurity practitioner based in Dhaka, Bangladesh. My work sits at the intersection of security research, ethical hacking, and clear reporting — from hunting bugs to publishing CVE records and working through CTF challenges.</p>
+                        <p>I'm currently a CTF player with CyberRookie and a Student Ambassador at BLACKBOX.AI. I use TryHackMe and Hack The Box labs to keep my testing sharp, and I document the process behind each finding.</p>
+                        <p class="about-note"><span class="note-line" aria-hidden="true"></span> Evidence over claims. Scope, reproduce, document, disclose.</p>
+                    </div>
+
+                    <aside class="dossier" data-reveal data-delay="1" aria-label="Profile details">
+                        <div class="dossier-head">
+                            <span>PROFILE.LOG</span>
+                            <span class="dossier-status"><span class="badge-dot" aria-hidden="true"></span> ACTIVE</span>
+                        </div>
+                        <dl class="dossier-list">
+                            <div><dt>Focus</dt><dd>Web Application Security</dd></div>
+                            <div><dt>Location</dt><dd>Dhaka, Bangladesh</dd></div>
+                            <div><dt>Activity</dt><dd>CTF Player / CyberRookie</dd></div>
+                            <div><dt>Platforms</dt><dd>TryHackMe · Hack The Box</dd></div>
+                            <div><dt>CVE credits</dt><dd>3 · VulDB CNA</dd></div>
+                        </dl>
+                        <p class="dossier-foot"><span aria-hidden="true">&gt;</span> <a href="#research">View public research ↗</a></p>
+                    </aside>
+                </div>
+
+                <div class="summary-block" data-reveal data-delay="1">
+                    <p class="eyebrow">Professional summary</p>
+                    <div class="summary-band">
+                        <article class="summary-item">
+                            <span class="summary-label">Focus</span>
+                            <h3>Web application security</h3>
+                            <p>Access control, authentication flows, file upload paths, and the reporting that turns a finding into a fix.</p>
+                        </article>
+                        <article class="summary-item">
+                            <span class="summary-label">Method</span>
+                            <h3>Reproduce before reporting</h3>
+                            <p>Scope the target, reproduce in a lab, capture evidence, write a clear report, and disclose responsibly.</p>
+                        </article>
+                        <article class="summary-item">
+                            <span class="summary-label">Currently</span>
+                            <h3>Research and competition</h3>
+                            <p>CTF player at CyberRookie, Student Ambassador at BLACKBOX.AI, and independent security researcher.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="about-stats" data-reveal data-delay="2">
+                    <div class="stat">
+                        <span class="stat-label">CVE credits</span>
+                        <span class="stat-value" data-count="3">3</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Certifications</span>
+                        <span class="stat-value" data-count="4">4</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Public CTF results</span>
+                        <span class="stat-value" data-count="2">2</span>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ═══════════════════ SKILLS ═══════════════════ -->
-    <section class="section section-alt" id="skills">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">
-                <span class="title-decorator">//</span> Skills
-            </h2>
-            <div class="skills-grid">
-                <!-- Security -->
-                <div class="skill-category animate-on-scroll">
-                    <div class="skill-category-header">
-                        <span class="skill-icon">🔐</span>
-                        <h3>Security</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Network Security</span>
-                        <span class="skill-tag">Cryptography</span>
-                        <span class="skill-tag">Web Security</span>
-                        <span class="skill-tag">Penetration Testing</span>
-                        <span class="skill-tag">Bug Hunting</span>
-                    </div>
+        <section class="section skills" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">Skills</p>
+                    <h2 class="section-title" id="skills-title">A toolkit built for <span class="text-accent">the field.</span></h2>
+                    <p class="section-lead">Web application security, penetration testing, reconnaissance, and the systems and tools behind them.</p>
                 </div>
-                <!-- Programming -->
-                <div class="skill-category animate-on-scroll">
-                    <div class="skill-category-header">
-                        <span class="skill-icon">💻</span>
-                        <h3>Programming</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">C#</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">HTML</span>
-                        <span class="skill-tag">CSS</span>
-                    </div>
+
+                <div class="skills-grid">
+                    <article class="skill-group" data-reveal>
+                        <div class="skill-group-head">
+                            <h3>Web Application Security</h3>
+                            <span class="skill-count">05</span>
+                        </div>
+                        <ul class="tag-list">
+                            <li>Web Application Security</li>
+                            <li>Access Control</li>
+                            <li>Authentication Flows</li>
+                            <li>File Upload Security</li>
+                            <li>Security Reporting</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-group" data-reveal data-delay="1">
+                        <div class="skill-group-head">
+                            <h3>Penetration Testing</h3>
+                            <span class="skill-count">05</span>
+                        </div>
+                        <ul class="tag-list">
+                            <li>Web Application Penetration Testing</li>
+                            <li>Manual Testing</li>
+                            <li>Exploit Validation</li>
+                            <li>Responsible Disclosure</li>
+                            <li>Remediation Notes</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-group" data-reveal data-delay="2">
+                        <div class="skill-group-head">
+                            <h3>Reconnaissance</h3>
+                            <span class="skill-count">04</span>
+                        </div>
+                        <ul class="tag-list">
+                            <li>Subdomain Enumeration</li>
+                            <li>HTTP Probing</li>
+                            <li>Attack Surface Mapping</li>
+                            <li>OSINT</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-group" data-reveal>
+                        <div class="skill-group-head">
+                            <h3>Vulnerability Assessment</h3>
+                            <span class="skill-count">04</span>
+                        </div>
+                        <ul class="tag-list">
+                            <li>Vulnerability Assessment</li>
+                            <li>Risk Rating</li>
+                            <li>Evidence Collection</li>
+                            <li>Reproduction Steps</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-group" data-reveal data-delay="1">
+                        <div class="skill-group-head">
+                            <h3>Security Tools</h3>
+                            <span class="skill-count">06</span>
+                        </div>
+                        <ul class="tag-list">
+                            <li>Burp Suite</li>
+                            <li>Nmap</li>
+                            <li>Nuclei</li>
+                            <li>Subfinder</li>
+                            <li>HTTPx</li>
+                            <li>Git / GitHub</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-group" data-reveal data-delay="2">
+                        <div class="skill-group-head">
+                            <h3>Programming &amp; Scripting</h3>
+                            <span class="skill-count">04</span>
+                        </div>
+                        <ul class="tag-list">
+                            <li>Python</li>
+                            <li>JavaScript</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-group skill-group--wide" data-reveal>
+                        <div class="skill-group-head">
+                            <h3>Linux &amp; Networking</h3>
+                            <span class="skill-count">06</span>
+                        </div>
+                        <ul class="tag-list">
+                            <li>Linux</li>
+                            <li>Networking</li>
+                            <li>Windows</li>
+                            <li>TCP/IP</li>
+                            <li>DNS</li>
+                            <li>HTTP</li>
+                        </ul>
+                    </article>
                 </div>
-                <!-- Others -->
-                <div class="skill-category animate-on-scroll">
-                    <div class="skill-category-header">
-                        <span class="skill-icon">⚙️</span>
-                        <h3>Others</h3>
+            </div>
+        </section>
+
+        <section class="section experience" id="experience" aria-labelledby="experience-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">Experience</p>
+                    <h2 class="section-title" id="experience-title">Where I'm <span class="text-accent">working now.</span></h2>
+                    <p class="section-lead">Current roles, independent research, and ongoing security practice.</p>
+                </div>
+
+                <ol class="timeline">
+                    <li class="timeline-item" data-reveal>
+                        <div class="timeline-date">2026 — Present</div>
+                        <div class="timeline-body">
+                            <span class="badge badge-active">Active</span>
+                            <h3>Independent Security Research</h3>
+                            <p>CVE &amp; vulnerability research</p>
+                            <p class="timeline-desc">Published three CVEs through VulDB: two BKWLD Decoy issues (authorization policy and Redactor upload) and a Headless CMS REST API information disclosure.</p>
+                            <ul class="timeline-tags">
+                                <li>CVE</li>
+                                <li>Web Security</li>
+                                <li>Disclosure</li>
+                            </ul>
+                            <div class="timeline-links">
+                                <a class="timeline-link" href="#research">Research ↗</a>
+                                <a class="timeline-link" href="https://www.cve.org/CVERecord?id=CVE-2026-121509" target="_blank" rel="noopener noreferrer">Latest CVE ↗</a>
+                            </div>
+                        </div>
+                        <span class="timeline-index" aria-hidden="true">1</span>
+                    </li>
+
+                    <li class="timeline-item" data-reveal data-delay="1">
+                        <div class="timeline-date">Oct 2025 — Present</div>
+                        <div class="timeline-body">
+                            <span class="badge badge-active">Active</span>
+                            <h3>CyberRookie</h3>
+                            <p>CTF Player</p>
+                            <p class="timeline-desc">Competing in jeopardy-style CTFs with the CyberRookie team across OSINT, web, and miscellaneous challenges.</p>
+                            <ul class="timeline-tags">
+                                <li>CTF</li>
+                                <li>OSINT</li>
+                                <li>Web</li>
+                            </ul>
+                            <div class="timeline-links">
+                                <a class="timeline-link" href="https://ctftime.org/team/372632" target="_blank" rel="noopener noreferrer">Team profile ↗</a>
+                            </div>
+                        </div>
+                        <span class="timeline-index" aria-hidden="true">2</span>
+                    </li>
+
+                    <li class="timeline-item" data-reveal data-delay="2">
+                        <div class="timeline-date">Aug 2024 — Present</div>
+                        <div class="timeline-body">
+                            <span class="badge badge-active">Active</span>
+                            <h3>BLACKBOX.AI</h3>
+                            <p>Student Ambassador</p>
+                            <p class="timeline-desc">Student ambassador program focused on community and developer engagement.</p>
+                            <ul class="timeline-tags">
+                                <li>Community</li>
+                                <li>Developer Relations</li>
+                            </ul>
+                        </div>
+                        <span class="timeline-index" aria-hidden="true">3</span>
+                    </li>
+
+                    <li class="timeline-item" data-reveal data-delay="3">
+                        <div class="timeline-date">Jan 2024 — Present</div>
+                        <div class="timeline-body">
+                            <span class="badge badge-active">Active</span>
+                            <h3>Bug Bounty &amp; Pentesting</h3>
+                            <p>Web application security testing</p>
+                            <p class="timeline-desc">Scoped web application testing, reconnaissance, manual validation, and clear reporting.</p>
+                            <ul class="timeline-tags">
+                                <li>Web Security</li>
+                                <li>Recon</li>
+                                <li>Reporting</li>
+                            </ul>
+                            <div class="timeline-links">
+                                <a class="timeline-link" href="#bug-bounty">Disclosure record ↗</a>
+                            </div>
+                        </div>
+                        <span class="timeline-index" aria-hidden="true">4</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section projects" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">Projects</p>
+                    <h2 class="section-title" id="projects-title">Selected work, <span class="text-accent">documented.</span></h2>
+                    <p class="section-lead">Public repositories and research artifacts, with source links and the details that matter.</p>
+                </div>
+
+                <div class="project-grid">
+                    <article class="project-card" data-reveal>
+                        <div class="project-head">
+                            <span class="project-kicker">Portfolio / Web</span>
+                            <span class="project-status">Live</span>
+                        </div>
+                        <h3>Rony Ahmed — Portfolio</h3>
+                        <p class="project-desc">A responsive security portfolio built with semantic HTML, modern CSS, and vanilla JavaScript. Includes motion, mobile navigation, contact flow, and a print-ready CV.</p>
+                        <ul class="project-features">
+                            <li>Responsive desktop and mobile layout</li>
+                            <li>Accessible navigation and focus states</li>
+                            <li>Scroll reveal and reduced-motion support</li>
+                            <li>Print-ready CV and PDF download</li>
+                        </ul>
+                        <ul class="project-tech">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="project-link" href="https://github.com/solo506/portfolio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            <a class="project-link project-link--muted" href="https://portfolio-lovat-ten-11.vercel.app/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-reveal data-delay="1">
+                        <div class="project-head">
+                            <span class="project-kicker">CVE research / PHP</span>
+                            <span class="project-status">Published</span>
+                        </div>
+                        <h3>BKWLD Decoy — CVE-2026-116471</h3>
+                        <p class="project-desc">Public research repository documenting an improper privilege management flaw in BKWLD Decoy's authorization policy (up to 5.11.1).</p>
+                        <ul class="project-features">
+                            <li>CVE record and disclosure timeline</li>
+                            <li>Reproduction details and public PoC</li>
+                            <li>Vendor contact and coordinated disclosure</li>
+                            <li>CVSS 3.1: 4.3 (Medium)</li>
+                        </ul>
+                        <ul class="project-tech">
+                            <li>PHP</li>
+                            <li>Laravel</li>
+                            <li>Security Research</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="project-link" href="https://github.com/solo506/bkwld-decoy-cve-2026-116471" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            <a class="project-link project-link--muted" href="https://nvd.nist.gov/vuln/detail/CVE-2026-116471" target="_blank" rel="noopener noreferrer">NVD ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-reveal data-delay="2">
+                        <div class="project-head">
+                            <span class="project-kicker">CVE research / PHP</span>
+                            <span class="project-status">Published</span>
+                        </div>
+                        <h3>BKWLD Decoy — CVE-2026-138430</h3>
+                        <p class="project-desc">Research repository for an unrestricted upload in the Redactor endpoint that can place executable PHP under the web root.</p>
+                        <ul class="project-features">
+                            <li>Upload path and extension analysis</li>
+                            <li>Impact analysis and reproduction</li>
+                            <li>CVE record and public report</li>
+                            <li>CVSS 3.1: 6.3 (Medium)</li>
+                        </ul>
+                        <ul class="project-tech">
+                            <li>PHP</li>
+                            <li>Laravel</li>
+                            <li>File Upload</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="project-link" href="https://github.com/solo506/BKWLD-Decoy-Unauthenticated-PHP-Code-Execution" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            <a class="project-link project-link--muted" href="https://nvd.nist.gov/vuln/detail/CVE-2026-138430" target="_blank" rel="noopener noreferrer">NVD ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-reveal data-delay="3">
+                        <div class="project-head">
+                            <span class="project-kicker">CVE research / WordPress</span>
+                            <span class="project-status">Published</span>
+                        </div>
+                        <h3>Headless CMS — CVE-2026-121509</h3>
+                        <p class="project-desc">Public record for an unauthenticated REST API information disclosure in the Headless CMS WordPress plugin (2.0.0–2.0.4).</p>
+                        <ul class="project-features">
+                            <li>Unauthenticated REST API access</li>
+                            <li>Draft, private, and future post disclosure</li>
+                            <li>CVE record and public exploit</li>
+                            <li>CVSS 3.1: 5.3 (Medium)</li>
+                        </ul>
+                        <ul class="project-tech">
+                            <li>WordPress</li>
+                            <li>PHP</li>
+                            <li>REST API</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="project-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-121509" target="_blank" rel="noopener noreferrer">NVD ↗</a>
+                            <a class="project-link project-link--muted" href="https://www.cve.org/CVERecord?id=CVE-2026-121509" target="_blank" rel="noopener noreferrer">CVE.org ↗</a>
+                            <a class="project-link project-link--muted" href="https://vuldb.com/vuln/430285" target="_blank" rel="noopener noreferrer">VulDB ↗</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cv" id="cv" aria-labelledby="cv-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">CV / Resume</p>
+                    <h2 class="section-title" id="cv-title">The full <span class="text-accent">record.</span></h2>
+                    <p class="section-lead">A concise, print-ready CV covering experience, research, certifications, and education.</p>
+                </div>
+
+                <div class="cv-panel" data-reveal>
+                    <div class="cv-copy">
+                        <p class="eyebrow">Rony Ahmed / 2026</p>
+                        <h3 class="cv-title">Security work,<br>documented.</h3>
+                        <p class="cv-text">Download the current CV for a concise summary of my security experience, public research, certifications, and education. The PDF is generated from the same verified content used on this page.</p>
+                        <div class="cv-actions">
+                            <a class="btn btn-primary" href="Rony-Ahmed-CV.pdf" download>
+                                Download CV (PDF)
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </a>
+                            <a class="btn btn-ghost" href="cv.html">
+                                View online
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </a>
+                        </div>
+                        <div class="cv-facts">
+                            <div class="cv-fact"><span>Updated</span><strong>December 2026</strong></div>
+                            <div class="cv-fact"><span>Format</span><strong>PDF · A4</strong></div>
+                            <div class="cv-fact"><span>Focus</span><strong>Web application security</strong></div>
+                            <div class="cv-fact"><span>Public research</span><strong>3 CVEs · VulDB CNA</strong></div>
+                        </div>
                     </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Operating Systems</span>
-                        <span class="skill-tag">Networking</span>
-                        <span class="skill-tag">Windows</span>
-                        <span class="skill-tag">Linux</span>
+                    <div class="cv-preview" aria-hidden="true">
+                        <div class="cv-paper">
+                            <div class="cv-paper-head">
+                                <div>
+                                    <div class="cv-paper-name">Rony Ahmed</div>
+                                    <div class="cv-paper-role">Cybersecurity Specialist</div>
+                                </div>
+                                <div class="cv-paper-tag">CV / 2026</div>
+                            </div>
+                            <div class="cv-paper-lines">
+                                <span class="cv-paper-line"></span>
+                                <span class="cv-paper-line cv-paper-line--short"></span>
+                                <span class="cv-paper-line"></span>
+                                <span class="cv-paper-line cv-paper-line--accent"></span>
+                                <span class="cv-paper-line cv-paper-line--short"></span>
+                                <span class="cv-paper-line"></span>
+                            </div>
+                            <div class="cv-paper-meta">
+                                <span>Dhaka, BD</span>
+                                <span>roniahmed5558@gmail.com</span>
+                            </div>
+                        </div>
+                        <p class="cv-note">Print-ready · A4 · verified content</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
-    <section class="section" id="experience">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">
-                <span class="title-decorator">//</span> Experience
-            </h2>
-            <div class="timeline">
-                <div class="timeline-item animate-on-scroll">
-                    <div class="timeline-marker">
-                        <div class="timeline-dot"></div>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-badge active">Active</div>
-                        <h3 class="timeline-company">BLACKBOX.AI</h3>
-                        <p class="timeline-role">Student Ambassador</p>
-                        <p class="timeline-date">
-                            <span class="date-icon">📅</span> August 2024 — Present
-                        </p>
-                    </div>
+        <section class="section research" id="research" aria-labelledby="research-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">Research</p>
+                    <h2 class="section-title" id="research-title">Evidence over <span class="text-accent">claims.</span></h2>
+                    <p class="section-lead">Public CVE records and security research. Every finding links to a primary source.</p>
                 </div>
-                <div class="timeline-item animate-on-scroll">
-                    <div class="timeline-marker">
-                        <div class="timeline-dot"></div>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-badge active">Active</div>
-                        <h3 class="timeline-company">Bug Bounty</h3>
-                        <p class="timeline-role">Pentesting (Bug Bounty Hunter)</p>
-                        <p class="timeline-date">
-                            <span class="date-icon">📅</span> January 2024 — Present
-                        </p>
-                    </div>
+
+                <div class="subhead subhead--first" data-reveal>
+                    <h3>CVE &amp; vulnerability research</h3>
+                    <p>Published records with vendor coordination, severity context, and public references.</p>
+                </div>
+
+                <div class="research-grid">
+                    <article class="finding-card" data-reveal>
+                        <div class="finding-head">
+                            <span class="finding-id">CVE-2026-116471</span>
+                            <span class="finding-severity severity-medium">Medium · 4.3</span>
+                        </div>
+                        <h3>BKWLD Decoy — Authorization Policy</h3>
+                        <p class="finding-sub">BKWLD Decoy ≤ 5.11.1 · Policy.php · Improper privilege management</p>
+                        <p class="finding-summary">The role argument in the authorization policy can be manipulated, altering privilege handling. The vendor was contacted; no response was received, and a public exploit is available.</p>
+                        <dl class="finding-meta">
+                            <div><dt>Affected</dt><dd>BKWLD Decoy up to 5.11.1</dd></div>
+                            <div><dt>Category</dt><dd>Improper privilege management</dd></div>
+                            <div><dt>Severity</dt><dd>Medium · CVSS 3.1 4.3 / CVSS 4.0 5.3</dd></div>
+                            <div><dt>Disclosure</dt><dd>VulDB CNA · 2026-10-26</dd></div>
+                        </dl>
+                        <div class="finding-foot">
+                            <a class="finding-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-116471" target="_blank" rel="noopener noreferrer">NVD ↗</a>
+                            <a class="finding-link" href="https://www.cve.org/CVERecord?id=CVE-2026-116471" target="_blank" rel="noopener noreferrer">CVE.org ↗</a>
+                            <a class="finding-link" href="https://github.com/solo506/bkwld-decoy-cve-2026-116471" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="finding-card" data-reveal data-delay="1">
+                        <div class="finding-head">
+                            <span class="finding-id">CVE-2026-138430</span>
+                            <span class="finding-severity severity-medium">Medium · 6.3</span>
+                        </div>
+                        <h3>BKWLD Decoy — Redactor Upload</h3>
+                        <p class="finding-sub">BKWLD Decoy ≤ 5.11.1 · Redactor.php · CWE-434</p>
+                        <p class="finding-summary">The Redactor upload endpoint passes files to storage without validating extension or content. With uploads under the web root, an authenticated upload can become executable PHP.</p>
+                        <dl class="finding-meta">
+                            <div><dt>Affected</dt><dd>BKWLD Decoy up to 5.11.1</dd></div>
+                            <div><dt>Category</dt><dd>Unrestricted upload (CWE-434)</dd></div>
+                            <div><dt>Severity</dt><dd>Medium · CVSS 3.1 6.3 / CVSS 4.0 5.3</dd></div>
+                            <div><dt>Disclosure</dt><dd>VulDB CNA · 2026-11-30</dd></div>
+                        </dl>
+                        <div class="finding-foot">
+                            <a class="finding-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-138430" target="_blank" rel="noopener noreferrer">NVD ↗</a>
+                            <a class="finding-link" href="https://www.cve.org/CVERecord?id=CVE-2026-138430" target="_blank" rel="noopener noreferrer">CVE.org ↗</a>
+                            <a class="finding-link" href="https://github.com/solo506/BKWLD-Decoy-Unauthenticated-PHP-Code-Execution" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="finding-card finding-card--wide" data-reveal data-delay="2">
+                        <div class="finding-head">
+                            <span class="finding-id">CVE-2026-121509</span>
+                            <span class="finding-severity severity-medium">Medium · 5.3</span>
+                        </div>
+                        <h3>Headless CMS Plugin — REST API Disclosure</h3>
+                        <p class="finding-sub">Headless CMS Plugin 2.0.0–2.0.4 · WordPress · CWE-200 / CWE-284</p>
+                        <p class="finding-summary">The unauthenticated <code>/wp-json/rae/v1/post</code> endpoint accepts <code>post_id</code> or <code>post_slug</code> and returns content for draft, private, and future posts. The vendor was contacted; no response was received, and a public exploit is available.</p>
+                        <dl class="finding-meta">
+                            <div><dt>Affected</dt><dd>Headless CMS Plugin 2.0.0–2.0.4</dd></div>
+                            <div><dt>Category</dt><dd>Information disclosure / improper access control</dd></div>
+                            <div><dt>Severity</dt><dd>Medium · CVSS 3.1 5.3 / CVSS 4.0 6.9 base</dd></div>
+                            <div><dt>Disclosure</dt><dd>VulDB CNA · 2026-11-03</dd></div>
+                        </dl>
+                        <div class="finding-foot">
+                            <a class="finding-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-121509" target="_blank" rel="noopener noreferrer">NVD ↗</a>
+                            <a class="finding-link" href="https://www.cve.org/CVERecord?id=CVE-2026-121509" target="_blank" rel="noopener noreferrer">CVE.org ↗</a>
+                            <a class="finding-link" href="https://vuldb.com/vuln/430285" target="_blank" rel="noopener noreferrer">VulDB ↗</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="subhead" data-reveal>
+                    <h3>Security research practice</h3>
+                    <p>Reproduction, evidence, and disclosure — with a preference for local labs and authorized scope.</p>
+                </div>
+
+                <div class="note-panel" data-reveal>
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    <p><strong>Method:</strong> testing is performed in disposable local labs or within authorized scope. Findings are documented with reproduction steps and evidence, and vendor contact is recorded where applicable. No live third-party system is tested without permission.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ═══════════════════ CERTIFICATIONS ═══════════════════ -->
-    <section class="section section-alt" id="certifications">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">
-                <span class="title-decorator">//</span> Certifications
-            </h2>
-            <div class="cert-grid">
-                <div class="cert-card animate-on-scroll">
-                    <div class="cert-icon">🏅</div>
-                    <div class="cert-info">
-                        <h3>Jr Penetration Tester</h3>
-                        <p>Certificate</p>
-                    </div>
-                    <div class="cert-badge-glow"></div>
+        <section class="section bug-bounty" id="bug-bounty" aria-labelledby="bug-bounty-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">Bug Bounty</p>
+                    <h2 class="section-title" id="bug-bounty-title">Testing within scope. <span class="text-accent">Reporting with evidence.</span></h2>
+                    <p class="section-lead">Bug bounty and responsible disclosure work, with public records where available.</p>
                 </div>
-                <div class="cert-card animate-on-scroll">
-                    <div class="cert-icon">🏅</div>
-                    <div class="cert-info">
-                        <h3>Web Application Pentesting</h3>
-                        <p>Certificate</p>
-                    </div>
-                    <div class="cert-badge-glow"></div>
+
+                <div class="recognition-grid">
+                    <article class="recognition-card" data-reveal>
+                        <div class="recognition-head">
+                            <div>
+                                <span class="recognition-org">BKWLD / Decoy</span>
+                                <h3>Authorization policy</h3>
+                            </div>
+                            <div class="recognition-seal" aria-hidden="true"><span><strong>CVE</strong>01</span></div>
+                        </div>
+                        <span class="recognition-status">Public CVE</span>
+                        <p class="recognition-desc">Reported through VulDB and published as CVE-2026-116471. The vendor was contacted; no response was received.</p>
+                        <dl class="recognition-meta">
+                            <div><dt>Category</dt><dd>Improper privilege management</dd></div>
+                            <div><dt>Recognition</dt><dd>CVE reporter credit</dd></div>
+                            <div><dt>Date</dt><dd>2026-10-26</dd></div>
+                            <div><dt>Scope</dt><dd>Authorized research / local lab</dd></div>
+                        </dl>
+                        <div class="recognition-foot">
+                            <a class="recognition-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-116471" target="_blank" rel="noopener noreferrer">NVD record ↗</a>
+                            <a class="recognition-link" href="https://www.cve.org/CVERecord?id=CVE-2026-116471" target="_blank" rel="noopener noreferrer">CVE.org ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="recognition-card" data-reveal data-delay="1">
+                        <div class="recognition-head">
+                            <div>
+                                <span class="recognition-org">BKWLD / Decoy</span>
+                                <h3>Redactor upload</h3>
+                            </div>
+                            <div class="recognition-seal" aria-hidden="true"><span><strong>CVE</strong>02</span></div>
+                        </div>
+                        <span class="recognition-status">Public CVE</span>
+                        <p class="recognition-desc">Published as CVE-2026-138430. The report documents the upload path, impact, and remediation notes.</p>
+                        <dl class="recognition-meta">
+                            <div><dt>Category</dt><dd>Unrestricted file upload</dd></div>
+                            <div><dt>Recognition</dt><dd>CVE reporter credit</dd></div>
+                            <div><dt>Date</dt><dd>2026-11-30</dd></div>
+                            <div><dt>Scope</dt><dd>Authorized research / local lab</dd></div>
+                        </dl>
+                        <div class="recognition-foot">
+                            <a class="recognition-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-138430" target="_blank" rel="noopener noreferrer">NVD record ↗</a>
+                            <a class="recognition-link" href="https://www.cve.org/CVERecord?id=CVE-2026-138430" target="_blank" rel="noopener noreferrer">CVE.org ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="recognition-card recognition-card--wide" data-reveal data-delay="2">
+                        <div class="recognition-head">
+                            <div>
+                                <span class="recognition-org">Headless CMS / WordPress</span>
+                                <h3>REST API disclosure</h3>
+                            </div>
+                            <div class="recognition-seal" aria-hidden="true"><span><strong>CVE</strong>03</span></div>
+                        </div>
+                        <span class="recognition-status">Public CVE</span>
+                        <p class="recognition-desc">Published as CVE-2026-121509. The record documents unauthenticated access to draft, private, and future post content through the plugin's REST API.</p>
+                        <dl class="recognition-meta">
+                            <div><dt>Category</dt><dd>Information disclosure</dd></div>
+                            <div><dt>Recognition</dt><dd>CVE reporter credit</dd></div>
+                            <div><dt>Date</dt><dd>2026-11-03</dd></div>
+                            <div><dt>Scope</dt><dd>Authorized research</dd></div>
+                        </dl>
+                        <div class="recognition-foot">
+                            <a class="recognition-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-121509" target="_blank" rel="noopener noreferrer">NVD record ↗</a>
+                            <a class="recognition-link" href="https://www.cve.org/CVERecord?id=CVE-2026-121509" target="_blank" rel="noopener noreferrer">CVE.org ↗</a>
+                            <a class="recognition-link" href="https://vuldb.com/vuln/430285" target="_blank" rel="noopener noreferrer">VulDB ↗</a>
+                        </div>
+                    </article>
                 </div>
-                <div class="cert-card animate-on-scroll">
-                    <div class="cert-icon">🏅</div>
-                    <div class="cert-info">
-                        <h3>Industrial Intrusion</h3>
-                        <p>Certificate</p>
-                    </div>
-                    <div class="cert-badge-glow"></div>
-                </div>
-                <div class="cert-card animate-on-scroll">
-                    <div class="cert-icon">🏅</div>
-                    <div class="cert-info">
-                        <h3>CompTIA Pentest+</h3>
-                        <p>Certificate</p>
-                    </div>
-                    <div class="cert-badge-glow"></div>
+
+                <div class="note-panel" data-reveal>
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    <p><strong>Disclosure note:</strong> no reward or bug-bounty hall-of-fame placement is claimed without a public source. This page lists public CVE credits and published research only.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ═══════════════════ EDUCATION ═══════════════════ -->
-    <section class="section" id="education">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">
-                <span class="title-decorator">//</span> Education
-            </h2>
-            <div class="education-grid">
-                <div class="edu-card animate-on-scroll">
-                    <div class="edu-icon">🎓</div>
-                    <div class="edu-info">
+        <section class="section hall-of-fame" id="hall-of-fame" aria-labelledby="hall-of-fame-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">Hall of Fame</p>
+                    <h2 class="section-title" id="hall-of-fame-title">Public recognition, <span class="text-accent">with receipts.</span></h2>
+                    <p class="section-lead">CVE credits and public acknowledgements. Bug-bounty hall-of-fame entries are added only when a program publishes them.</p>
+                </div>
+
+                <div class="recognition-grid">
+                    <article class="recognition-card" data-reveal>
+                        <div class="recognition-head">
+                            <div>
+                                <span class="recognition-org">VulDB CNA</span>
+                                <h3>CVE-2026-116471</h3>
+                            </div>
+                            <div class="recognition-seal" aria-hidden="true"><span><strong>CVE</strong>Credit</span></div>
+                        </div>
+                        <span class="recognition-status">Reporter credit</span>
+                        <p class="recognition-desc">Publicly credited as the reporter in the CVE record for the BKWLD Decoy authorization policy issue.</p>
+                        <dl class="recognition-meta">
+                            <div><dt>Organization</dt><dd>VulDB / BKWLD</dd></div>
+                            <div><dt>Recognition</dt><dd>CVE reporter credit</dd></div>
+                            <div><dt>Date</dt><dd>2026-10-26</dd></div>
+                            <div><dt>Record</dt><dd>CVE.org / NVD</dd></div>
+                        </dl>
+                        <div class="recognition-foot">
+                            <a class="recognition-link" href="https://www.cve.org/CVERecord?id=CVE-2026-116471" target="_blank" rel="noopener noreferrer">CVE.org record ↗</a>
+                            <a class="recognition-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-116471" target="_blank" rel="noopener noreferrer">NVD ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="recognition-card" data-reveal data-delay="1">
+                        <div class="recognition-head">
+                            <div>
+                                <span class="recognition-org">VulDB CNA</span>
+                                <h3>CVE-2026-138430</h3>
+                            </div>
+                            <div class="recognition-seal" aria-hidden="true"><span><strong>CVE</strong>Credit</span></div>
+                        </div>
+                        <span class="recognition-status">Reporter credit</span>
+                        <p class="recognition-desc">Publicly credited as the reporter in the CVE record for the BKWLD Decoy Redactor upload issue.</p>
+                        <dl class="recognition-meta">
+                            <div><dt>Organization</dt><dd>VulDB / BKWLD</dd></div>
+                            <div><dt>Recognition</dt><dd>CVE reporter credit</dd></div>
+                            <div><dt>Date</dt><dd>2026-11-30</dd></div>
+                            <div><dt>Record</dt><dd>CVE.org / NVD</dd></div>
+                        </dl>
+                        <div class="recognition-foot">
+                            <a class="recognition-link" href="https://www.cve.org/CVERecord?id=CVE-2026-138430" target="_blank" rel="noopener noreferrer">CVE.org record ↗</a>
+                            <a class="recognition-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-138430" target="_blank" rel="noopener noreferrer">NVD ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="recognition-card recognition-card--wide" data-reveal data-delay="2">
+                        <div class="recognition-head">
+                            <div>
+                                <span class="recognition-org">VulDB CNA</span>
+                                <h3>CVE-2026-121509</h3>
+                            </div>
+                            <div class="recognition-seal" aria-hidden="true"><span><strong>CVE</strong>Credit</span></div>
+                        </div>
+                        <span class="recognition-status">Reporter credit</span>
+                        <p class="recognition-desc">Publicly credited as the reporter in the CVE record for the Headless CMS Plugin REST API information disclosure.</p>
+                        <dl class="recognition-meta">
+                            <div><dt>Organization</dt><dd>VulDB / Headless CMS</dd></div>
+                            <div><dt>Recognition</dt><dd>CVE reporter credit</dd></div>
+                            <div><dt>Date</dt><dd>2026-11-03</dd></div>
+                            <div><dt>Record</dt><dd>CVE.org / NVD</dd></div>
+                        </dl>
+                        <div class="recognition-foot">
+                            <a class="recognition-link" href="https://www.cve.org/CVERecord?id=CVE-2026-121509" target="_blank" rel="noopener noreferrer">CVE.org record ↗</a>
+                            <a class="recognition-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-121509" target="_blank" rel="noopener noreferrer">NVD ↗</a>
+                            <a class="recognition-link" href="https://vuldb.com/vuln/430285" target="_blank" rel="noopener noreferrer">VulDB ↗</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="note-panel" data-reveal>
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    <p><strong>Verified only:</strong> no bug bounty reward or Hall of Fame placement is claimed without a public source. CVE credits above are linked to the primary records.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section ctf" id="ctf" aria-labelledby="ctf-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">CTF</p>
+                    <h2 class="section-title" id="ctf-title">Competition, measured in <span class="text-accent">results.</span></h2>
+                    <p class="section-lead">Public CTF results and team activity. Rankings are snapshots and may change.</p>
+                </div>
+
+                <div class="ctf-grid">
+                    <article class="ctf-card" data-reveal>
+                        <div class="ctf-head">
+                            <span class="ctf-rank">412th</span>
+                            <span class="ctf-badge">Individual</span>
+                        </div>
+                        <h3>OSINT Industries CTF</h3>
+                        <p class="ctf-platform">ctf.osint.industries</p>
+                        <p class="ctf-desc">142 points across nine OSINT and GEOINT challenges.</p>
+                        <dl class="ctf-meta">
+                            <div><dt>Ranking</dt><dd>412th</dd></div>
+                            <div><dt>Platform</dt><dd>OSINT Industries</dd></div>
+                            <div><dt>Date</dt><dd>2026</dd></div>
+                            <div><dt>Result</dt><dd>142 points / 9 solves</dd></div>
+                        </dl>
+                        <div class="ctf-foot">
+                            <a class="ctf-link" href="https://ctf.osint.industries/users/10199" target="_blank" rel="noopener noreferrer">Profile ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="ctf-card" data-reveal data-delay="1">
+                        <div class="ctf-head">
+                            <span class="ctf-rank">258th</span>
+                            <span class="ctf-badge">Team</span>
+                        </div>
+                        <h3>CyberRookie</h3>
+                        <p class="ctf-platform">CTFtime</p>
+                        <p class="ctf-desc">Active CTF player with CyberRookie; the team's 2026 overall rating place is 258th.</p>
+                        <dl class="ctf-meta">
+                            <div><dt>Ranking</dt><dd>258th (team)</dd></div>
+                            <div><dt>Team</dt><dd>CyberRookie</dd></div>
+                            <div><dt>Date</dt><dd>2025 — Present</dd></div>
+                            <div><dt>Result</dt><dd>262.831 rating points</dd></div>
+                        </dl>
+                        <div class="ctf-foot">
+                            <a class="ctf-link" href="https://ctftime.org/team/372632" target="_blank" rel="noopener noreferrer">Team profile ↗</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="note-panel" data-reveal>
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    <p><strong>Snapshot:</strong> rankings are public scoreboard values and may change after this page is updated. Profile links point to the live record.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section certifications" id="certifications" aria-labelledby="certifications-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">Certifications</p>
+                    <h2 class="section-title" id="certifications-title">Credentials and <span class="text-accent">training.</span></h2>
+                    <p class="section-lead">Completed certifications across penetration testing, web security, and red team operations.</p>
+                </div>
+
+                <div class="cert-grid">
+                    <article class="cert-card" data-reveal>
+                        <span class="cert-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.4c0 4.4 3.2 8.3 7.5 9.6 4.3-1.3 7.5-5.2 7.5-9.6V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m8.8 12 2.1 2.1 4.3-4.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <div class="cert-info">
+                            <span class="cert-type">Learning path</span>
+                            <h3>Junior Penetration Tester</h3>
+                            <p class="cert-issuer">TryHackMe</p>
+                        </div>
+                        <span class="cert-index" aria-hidden="true">1</span>
+                    </article>
+
+                    <article class="cert-card" data-reveal data-delay="1">
+                        <span class="cert-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.4c0 4.4 3.2 8.3 7.5 9.6 4.3-1.3 7.5-5.2 7.5-9.6V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m8.8 12 2.1 2.1 4.3-4.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <div class="cert-info">
+                            <span class="cert-type">Professional certificate</span>
+                            <h3>Web Pentesting Essentials</h3>
+                        </div>
+                        <span class="cert-index" aria-hidden="true">2</span>
+                    </article>
+
+                    <article class="cert-card" data-reveal data-delay="2">
+                        <span class="cert-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.4c0 4.4 3.2 8.3 7.5 9.6 4.3-1.3 7.5-5.2 7.5-9.6V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m8.8 12 2.1 2.1 4.3-4.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <div class="cert-info">
+                            <span class="cert-type">Course certificate</span>
+                            <h3>Be A White Hat Hacker and Pen Tester</h3>
+                            <p class="cert-issuer">Eduonix Learning Solutions</p>
+                        </div>
+                        <span class="cert-index" aria-hidden="true">3</span>
+                    </article>
+
+                    <article class="cert-card" data-reveal data-delay="3">
+                        <span class="cert-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.4c0 4.4 3.2 8.3 7.5 9.6 4.3-1.3 7.5-5.2 7.5-9.6V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m8.8 12 2.1 2.1 4.3-4.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <div class="cert-info">
+                            <span class="cert-type">Practical certification</span>
+                            <h3>CRTA — Certified Red Team Analyst</h3>
+                            <p class="cert-issuer">CyberWarfare Labs</p>
+                        </div>
+                        <span class="cert-index" aria-hidden="true">4</span>
+                    </article>
+                </div>
+
+                <p class="cert-note" data-reveal>Certificate images and credential IDs are available on request. No unverified credential IDs are published here.</p>
+            </div>
+        </section>
+
+        <section class="section education" id="education" aria-labelledby="education-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">Education</p>
+                    <h2 class="section-title" id="education-title">The foundation <span class="text-accent">behind the work.</span></h2>
+                    <p class="section-lead">Academic background in computer science and engineering.</p>
+                </div>
+
+                <div class="education-grid">
+                    <article class="edu-card" data-reveal>
+                        <span class="edu-index" aria-hidden="true">1</span>
+                        <h3>Borak Polytechnic Institute</h3>
+                        <p>Diploma in Computer Science &amp; Engineering</p>
+                        <span class="edu-type">Diploma</span>
+                    </article>
+                    <article class="edu-card" data-reveal data-delay="1">
+                        <span class="edu-index" aria-hidden="true">2</span>
                         <h3>City University</h3>
                         <p>BSc in CSC (Computer Science)</p>
-                    </div>
-                </div>
-                <div class="edu-card animate-on-scroll">
-                    <div class="edu-icon">🎓</div>
-                    <div class="edu-info">
-                        <h3>Borak Polytechnic Institute</h3>
-                        <p>CSC (Computer Science)</p>
-                    </div>
-                </div>
-                <div class="edu-card animate-on-scroll">
-                    <div class="edu-icon">🏫</div>
-                    <div class="edu-info">
+                        <span class="edu-type">Undergraduate</span>
+                    </article>
+                    <article class="edu-card" data-reveal data-delay="2">
+                        <span class="edu-index" aria-hidden="true">3</span>
                         <h3>Dhamrai Harding School</h3>
                         <p>Secondary Education</p>
-                    </div>
+                        <span class="edu-type">School</span>
+                    </article>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- ═══════════════════ PROJECTS / WRITEUPS ═══════════════════ -->
-    <section class="section section-alt" id="projects">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">
-                <span class="title-decorator">//</span> Projects & Writeups
-            </h2>
-            <div class="projects-grid">
-                <div class="project-card animate-on-scroll">
-                    <div class="project-card-inner">
-                        <div class="project-icon">📝</div>
-                        <h3>CTF Writeup</h3>
-                        <p class="project-desc">Detailed walkthrough of a Capture The Flag challenge.</p>
-                        <span class="project-status">Coming Soon</span>
-                    </div>
-                    <div class="project-scanline"></div>
-                </div>
-                <div class="project-card animate-on-scroll">
-                    <div class="project-card-inner">
-                        <div class="project-icon">🐛</div>
-                        <h3>Bug Bounty Finding</h3>
-                        <p class="project-desc">Write-up of a vulnerability discovered through bug bounty.</p>
-                        <span class="project-status">Coming Soon</span>
-                    </div>
-                    <div class="project-scanline"></div>
-                </div>
-                <div class="project-card animate-on-scroll">
-                    <div class="project-card-inner">
-                        <div class="project-icon">🔓</div>
-                        <h3>Security Research</h3>
-                        <p class="project-desc">In-depth security analysis and exploitation techniques.</p>
-                        <span class="project-status">Coming Soon</span>
-                    </div>
-                    <div class="project-scanline"></div>
-                </div>
+                <p class="edu-note" data-reveal>Academic documents are available on request.</p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ═══════════════════ CONTACT ═══════════════════ -->
-    <section class="section" id="contact">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">
-                <span class="title-decorator">//</span> Contact
-            </h2>
-            <div class="contact-content animate-on-scroll">
-                <p class="contact-intro">Interested in working together or just want to say hello? Feel free to reach out.</p>
-                <div class="contact-cards">
-                    <a href="mailto:roniahmed5558@gmail.com" class="contact-card" target="_blank" rel="noopener">
-                        <div class="contact-icon">✉️</div>
-                        <div class="contact-label">Email</div>
-                        <div class="contact-value">roniahmed5558@gmail.com</div>
-                    </a>
-                    <a href="https://www.linkedin.com/in/ronyahmed-solox01" class="contact-card" target="_blank" rel="noopener">
-                        <div class="contact-icon">🔗</div>
-                        <div class="contact-label">LinkedIn</div>
-                        <div class="contact-value">linkedin.com/in/roniahmed</div>
-                    </a>
+        <section class="section platforms" id="platforms" aria-labelledby="platforms-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow">Platforms</p>
+                    <h2 class="section-title" id="platforms-title">Practice, measured in <span class="text-accent">labs.</span></h2>
+                    <p class="section-lead">Hands-on platforms used for continuous practice, CTFs, and web security labs.</p>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- ═══════════════════ FOOTER ═══════════════════ -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <span class="logo-bracket">&lt;</span>RA<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+                <div class="platform-grid">
+                    <article class="platform-card" data-reveal>
+                        <div class="platform-head">
+                            <span class="platform-mark">TryHackMe</span>
+                            <span class="platform-badge">Public profile</span>
+                        </div>
+                        <h3>TryHackMe</h3>
+                        <p>Hands-on rooms and learning paths across web exploitation, networking, and privilege escalation. Profile: Solox01.</p>
+                        <div class="platform-stats">
+                            <span class="platform-stat">Junior Penetration Tester</span>
+                            <span class="platform-stat">Web security labs</span>
+                        </div>
+                        <div class="platform-foot">
+                            <a class="platform-link" href="https://tryhackme.com/p/Solox01" target="_blank" rel="noopener noreferrer">View profile ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="platform-card" data-reveal data-delay="1">
+                        <div class="platform-head">
+                            <span class="platform-mark">Hack The Box</span>
+                            <span class="platform-badge">Platform</span>
+                        </div>
+                        <h3>Hack The Box</h3>
+                        <p>Active labs and machines for practical penetration testing. A public HTB profile link will be added when available.</p>
+                        <div class="platform-stats">
+                            <span class="platform-stat">Labs &amp; machines</span>
+                            <span class="platform-stat">Web &amp; network</span>
+                        </div>
+                        <div class="platform-foot">
+                            <a class="platform-link" href="https://www.hackthebox.com/" target="_blank" rel="noopener noreferrer">Visit platform ↗</a>
+                        </div>
+                    </article>
                 </div>
-                <p class="footer-text">&copy; 2024 Roni Ahmed. All rights reserved.</p>
-                <p class="footer-tagline">Built with <span class="text-accent">passion</span> & <span class="text-accent">security</span> in mind.</p>
+
+                <div class="note-panel" data-reveal>
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    <p><strong>Public links only:</strong> private or unverified platform profiles are not listed. The TryHackMe profile is public; the Hack The Box profile link will be added once it is published.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div class="contact-copy" data-reveal>
+                    <p class="eyebrow">Contact</p>
+                    <h2 class="contact-title" id="contact-title">Let's start a <span class="text-accent">conversation.</span></h2>
+                    <p class="section-lead">Open to security roles, research collaborations, and CTF teams. The fastest way to reach me is email.</p>
+
+                    <div class="contact-links">
+                        <a class="contact-row" href="mailto:roniahmed5558@gmail.com">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">roniahmed5558@gmail.com</span>
+                            <span class="contact-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="contact-row" href="https://www.linkedin.com/in/ronyahmed-solox01" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-label">LinkedIn</span>
+                            <span class="contact-value">in/ronyahmed-solox01</span>
+                            <span class="contact-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="contact-row" href="https://github.com/solo506" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-value">github.com/solo506</span>
+                            <span class="contact-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="contact-row" href="https://tryhackme.com/p/Solox01" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-label">TryHackMe</span>
+                            <span class="contact-value">tryhackme.com/p/Solox01</span>
+                            <span class="contact-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="contact-row" href="https://ctftime.org/team/372632" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-label">CTFtime</span>
+                            <span class="contact-value">CyberRookie / team 372632</span>
+                            <span class="contact-arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+
+                    <div class="contact-actions">
+                        <a class="btn btn-ghost" href="Rony-Ahmed-CV.pdf" download>
+                            Download CV
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                        <button class="copy-email" type="button" data-copy="roniahmed5558@gmail.com">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                            Copy email address
+                        </button>
+                    </div>
+
+                    <p class="contact-note">Dhaka, Bangladesh · UTC+6 · Email is the fastest route.</p>
+                </div>
+
+                <form class="contact-form" id="contactForm" action="mailto:roniahmed5558@gmail.com" method="post" enctype="text/plain" data-reveal data-delay="1">
+                    <div class="form-head">
+                        <span>Direct message</span>
+                        <span class="form-note">Opens your email app</span>
+                    </div>
+
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Your name" aria-describedby="nameError">
+                        <span class="field-error" id="nameError" role="alert"></span>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" aria-describedby="emailError">
+                        <span class="field-error" id="emailError" role="alert"></span>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required minlength="10" placeholder="What would you like to talk about?" aria-describedby="messageError"></textarea>
+                        <span class="field-error" id="messageError" role="alert"></span>
+                    </div>
+
+                    <button class="btn btn-primary form-submit" type="submit">
+                        Compose email
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <a class="brand" href="#top" aria-label="RA — Rony Ahmed, back to top">
+                    <span class="brand-mark" aria-hidden="true"><span class="brand-bracket">&lt;</span>RA<span class="brand-slash">/</span><span class="brand-bracket">&gt;</span></span>
+                </a>
+                <p>Cybersecurity specialist based in Dhaka, Bangladesh.</p>
+                <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span data-year>2026</span> Rony Ahmed. All rights reserved.</p>
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#research">Research</a>
+                    <a href="#ctf">CTF</a>
+                    <a href="#certifications">Certifications</a>
+                    <a href="#contact">Contact</a>
+                    <a href="cv.html">CV</a>
+                </nav>
+                <div class="footer-social" aria-label="Social links">
+                    <a href="https://github.com/solo506" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/ronyahmed-solox01" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="https://tryhackme.com/p/Solox01" target="_blank" rel="noopener noreferrer">TryHackMe ↗</a>
+                </div>
             </div>
         </div>
+        <div class="footer-mark" aria-hidden="true">RA</div>
     </footer>
 
-    <script src="script.js"></script>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js" defer></script>
 </body>
 </html>

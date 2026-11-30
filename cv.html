@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#06080a">
+
+    <title>Rony Ahmed — Curriculum Vitae</title>
+    <meta name="description" content="Curriculum vitae for Rony Ahmed, a cybersecurity specialist in Dhaka, Bangladesh, focused on web application security, penetration testing, and vulnerability research.">
+    <meta name="author" content="Rony Ahmed">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://portfolio-lovat-ten-11.vercel.app/cv.html">
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <link rel="stylesheet" href="assets/cv.css">
+</head>
+<body>
+    <div class="cv-toolbar">
+        <a class="toolbar-back" href="index.html">← Back to portfolio</a>
+        <div class="toolbar-actions">
+            <span class="toolbar-note">A4 · Print-ready</span>
+            <a class="toolbar-download" href="Rony-Ahmed-CV.pdf" download>Download PDF ↓</a>
+        </div>
+    </div>
+
+    <main class="cv-shell">
+        <article class="cv-paper" aria-labelledby="cv-name">
+            <header class="cv-head">
+                <h1 class="cv-name" id="cv-name">Rony Ahmed</h1>
+                <p class="cv-role">Cybersecurity Specialist · Penetration Tester · CTF Player</p>
+                <ul class="cv-contact">
+                    <li>Dhaka, Bangladesh</li>
+                    <li><a href="mailto:roniahmed5558@gmail.com">roniahmed5558@gmail.com</a></li>
+                    <li><a href="https://www.linkedin.com/in/ronyahmed-solox01" target="_blank" rel="noopener noreferrer">linkedin.com/in/ronyahmed-solox01</a></li>
+                    <li><a href="https://github.com/solo506" target="_blank" rel="noopener noreferrer">github.com/solo506</a></li>
+                    <li><a href="https://tryhackme.com/p/Solox01" target="_blank" rel="noopener noreferrer">tryhackme.com/p/Solox01</a></li>
+                </ul>
+            </header>
+
+            <section class="cv-section" aria-labelledby="cv-profile">
+                <h2 class="cv-section-title" id="cv-profile">Profile</h2>
+                <p class="cv-summary">Cybersecurity specialist focused on web application security, penetration testing, and vulnerability research. Published CVE researcher with three VulDB-assigned CVEs across authorization, upload, and information-disclosure findings. CTF player with CyberRookie, with hands-on practice across TryHackMe and Hack The Box.</p>
+            </section>
+
+            <section class="cv-section" aria-labelledby="cv-experience">
+                <h2 class="cv-section-title" id="cv-experience">Experience</h2>
+
+                <div class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3>Independent Security Research</h3>
+                        <span class="cv-entry-date">2026 — Present</span>
+                    </div>
+                    <p class="cv-entry-sub">Vulnerability research · responsible disclosure</p>
+                    <ul class="cv-list">
+                        <li>Published <strong>CVE-2026-116471</strong> (BKWLD Decoy ≤ 5.11.1, improper privilege management; CVSS 3.1 4.3), <strong>CVE-2026-138430</strong> (unrestricted upload, CWE-434; CVSS 3.1 6.3), and <strong>CVE-2026-121509</strong> (Headless CMS Plugin 2.0.0–2.0.4, REST API information disclosure; CVSS 3.1 5.3) through VulDB.</li>
+                        <li>Reproduce findings in disposable local labs; document impact, evidence, and coordinated vendor contact.</li>
+                    </ul>
+                </div>
+
+                <div class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3>CyberRookie — CTF Player</h3>
+                        <span class="cv-entry-date">Oct 2025 — Present</span>
+                    </div>
+                    <p class="cv-entry-sub">Competitive security · web, OSINT, misc</p>
+                    <ul class="cv-list">
+                        <li>Compete in jeopardy-style CTFs with the CyberRookie team; team rated 258th on CTFtime in 2026 with 262.831 points.</li>
+                    </ul>
+                </div>
+
+                <div class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3>BLACKBOX.AI — Student Ambassador</h3>
+                        <span class="cv-entry-date">Aug 2024 — Present</span>
+                    </div>
+                    <p class="cv-entry-sub">Community · developer engagement</p>
+                    <p>Student ambassador supporting community and developer engagement around an AI developer platform.</p>
+                </div>
+
+                <div class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3>Bug Bounty &amp; Penetration Testing</h3>
+                        <span class="cv-entry-date">Jan 2024 — Present</span>
+                    </div>
+                    <p class="cv-entry-sub">Independent · scoped web application testing</p>
+                    <p>Scoped web application testing covering reconnaissance, manual validation, evidence collection, and clear reporting. No reward or program placement is claimed without a public source.</p>
+                </div>
+            </section>
+
+            <section class="cv-section cv-research" aria-labelledby="cv-research">
+                <h2 class="cv-section-title" id="cv-research">Public Security Research</h2>
+
+                <div class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3><span>CVE-2026-116471</span> — BKWLD Decoy authorization policy</h3>
+                        <span class="cv-entry-date">2026-10-26</span>
+                    </div>
+                    <p>Improper privilege management in <strong>Policy.php</strong> through manipulation of the role argument; remotely exploitable, public exploit available, vendor notified with no response.</p>
+                    <p class="cv-meta-line">CVSS 3.1 4.3 Medium · CVSS 4.0 5.3 Medium · VulDB CNA · Reporter credit: Rony Ahmed</p>
+                </div>
+
+                <div class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3><span>CVE-2026-138430</span> — BKWLD Decoy Redactor upload</h3>
+                        <span class="cv-entry-date">2026-11-30</span>
+                    </div>
+                    <p>Unrestricted upload (CWE-434) in <strong>classes/Controllers/Redactor.php::store</strong>; with uploads stored under the web root, a crafted file can become executable PHP.</p>
+                    <p class="cv-meta-line">CVSS 3.1 6.3 Medium · CVSS 4.0 5.3 Medium · VulDB CNA · Reporter credit: Rony Ahmed</p>
+                </div>
+
+                <div class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3><span>CVE-2026-121509</span> — Headless CMS Plugin REST API disclosure</h3>
+                        <span class="cv-entry-date">2026-11-03</span>
+                    </div>
+                    <p>Unauthenticated information disclosure in the WordPress REST API endpoint <strong>/wp-json/rae/v1/post</strong>; manipulating <strong>post_id</strong> or <strong>post_slug</strong> returns draft, private, and future post content.</p>
+                    <p class="cv-meta-line">CVSS 3.1 5.3 Medium · CVSS 4.0 6.9 base · VulDB CNA · Reporter credit: Rony Ahmed</p>
+                </div>
+            </section>
+
+            <section class="cv-section" aria-labelledby="cv-ctf">
+                <h2 class="cv-section-title" id="cv-ctf">CTF &amp; Recognition</h2>
+                <ul class="cv-list">
+                    <li><strong>OSINT Industries CTF 2026</strong> — 412th place, 142 points, 9 solves.</li>
+                    <li><strong>CyberRookie</strong> — CTFtime team 372632; 258th overall, 262.831 rating points (2026 snapshot).</li>
+                </ul>
+                <div class="cv-tagline" aria-label="Research focus">
+                    <span>Web application security</span>
+                    <span>Access control</span>
+                    <span>Authentication</span>
+                    <span>File upload</span>
+                    <span>Responsible disclosure</span>
+                </div>
+            </section>
+
+            <section class="cv-section" aria-labelledby="cv-skills">
+                <h2 class="cv-section-title" id="cv-skills">Skills</h2>
+                <dl>
+                    <div class="cv-skill">
+                        <dt>Web security</dt>
+                        <dd>Access control, authentication flows, file upload security, security reporting</dd>
+                    </div>
+                    <div class="cv-skill">
+                        <dt>Penetration testing</dt>
+                        <dd>Manual web testing, exploit validation, evidence collection, remediation notes</dd>
+                    </div>
+                    <div class="cv-skill">
+                        <dt>Reconnaissance</dt>
+                        <dd>Subdomain enumeration, HTTP probing, attack surface mapping, OSINT</dd>
+                    </div>
+                    <div class="cv-skill">
+                        <dt>Tools</dt>
+                        <dd>Burp Suite, Nmap, Nuclei, Subfinder, HTTPx, Git / GitHub</dd>
+                    </div>
+                    <div class="cv-skill">
+                        <dt>Programming</dt>
+                        <dd>Python, JavaScript, HTML, CSS</dd>
+                    </div>
+                    <div class="cv-skill">
+                        <dt>Systems</dt>
+                        <dd>Linux, Windows, TCP/IP, DNS, HTTP, networking</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <div class="cv-split">
+                <section class="cv-section" aria-labelledby="cv-certifications">
+                    <h2 class="cv-section-title" id="cv-certifications">Certifications</h2>
+                    <ul class="cv-compact">
+                        <li>
+                            <strong>CRTA — Certified Red Team Analyst</strong>
+                            <span>CyberWarfare Labs · practical certification</span>
+                        </li>
+                        <li>
+                            <strong>Junior Penetration Tester</strong>
+                            <span>TryHackMe · learning path</span>
+                        </li>
+                        <li>
+                            <strong>Web Pentesting Essentials</strong>
+                            <span>Professional certificate</span>
+                        </li>
+                        <li>
+                            <strong>Be A White Hat Hacker and Pen Tester</strong>
+                            <span>Eduonix Learning Solutions</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="cv-section" aria-labelledby="cv-education">
+                    <h2 class="cv-section-title" id="cv-education">Education</h2>
+                    <ul class="cv-compact">
+                        <li>
+                            <strong>City University</strong>
+                            <span>BSc in CSC (Computer Science) · undergraduate</span>
+                        </li>
+                        <li>
+                            <strong>Borak Polytechnic Institute</strong>
+                            <span>Diploma in Computer Science &amp; Engineering</span>
+                        </li>
+                        <li>
+                            <strong>Dhamrai Harding School</strong>
+                            <span>Secondary Education</span>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <footer class="cv-foot">
+                <span>Rony Ahmed · Updated December 2026</span>
+                <span>Credential evidence available on request · <a href="https://portfolio-lovat-ten-11.vercel.app/">portfolio-lovat-ten-11.vercel.app</a></span>
+            </footer>
+        </article>
+    </main>
+</body>
+</html>

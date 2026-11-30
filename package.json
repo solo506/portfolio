@@ -1,0 +1,25 @@
+{
+  "name": "rony-ahmed-portfolio-cms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio website and secure admin CMS for Rony Ahmed",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node scripts/build.js",
+    "admin:create": "node scripts/create-admin.js",
+    "test:e2e": "node --env-file-if-exists=.env tests/e2e.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "multer": "^2.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

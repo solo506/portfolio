@@ -1,0 +1,24 @@
+{
+    "name": "Rony Ahmed — Security Portfolio",
+    "short_name": "Rony Ahmed",
+    "description": "Cybersecurity portfolio of Rony Ahmed, focused on web application security, penetration testing, vulnerability research, and CTF challenges.",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#06080a",
+    "theme_color": "#06080a",
+    "icons": [
+        {
+            "src": "/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}
