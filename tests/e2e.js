@@ -272,6 +272,11 @@ const record = (name, ok, detail = '') => {
     fs.writeFileSync(tmpPng, png);
 
     await page.goto(BASE + '/admin/media', { waitUntil: 'networkidle' });
+    // Remember what was already in the library so cleanup only removes files
+    // created by this run, never the operator's real media.
+    const preexistingMedia = await page.$$eval('form[action*="/admin/media/"][action$="/delete"]', (forms) =>
+        forms.map((f) => f.getAttribute('action').match(/\/admin\/media\/(\d+)\/delete/)?.[1]).filter(Boolean),
+    );
     await page.setInputFiles('#mediafile', tmpPng);
     await Promise.all([
         page.waitForNavigation({ waitUntil: 'networkidle' }),
@@ -427,6 +432,29 @@ const record = (name, ok, detail = '') => {
         page.locator('tr', { hasText: 'XSS' }).first().locator('form[action$="/delete"] button').click(),
     ]);
     record('XSS test row cleaned up', !(await page.textContent('body')).includes('XSS'));
+
+    /* ---------------- clean up uploaded test media ---------------- */
+    // Remove only the files this run created. Deleting the whole library would
+    // destroy real uploads if the suite were ever pointed at a live database.
+    await page.goto(BASE + '/admin/media', { waitUntil: 'networkidle' });
+    const allMediaIds = await page.$$eval('form[action*="/admin/media/"][action$="/delete"]', (forms) =>
+        forms.map((f) => f.getAttribute('action').match(/\/admin\/media\/(\d+)\/delete/)?.[1]).filter(Boolean),
+    );
+    const createdMedia = allMediaIds.filter((id) => !preexistingMedia.includes(id));
+    for (const id of createdMedia) {
+        const form = page.locator(`form[action="/admin/media/${id}/delete"]`);
+        if (await form.count()) {
+            await Promise.all([
+                page.waitForNavigation({ waitUntil: 'networkidle' }),
+                form.locator('button').click(),
+            ]);
+        }
+    }
+    const allMediaAfter = await page.$$eval('form[action*="/admin/media/"][action$="/delete"]', (forms) =>
+        forms.map((f) => f.getAttribute('action').match(/\/admin\/media\/(\d+)\/delete/)?.[1]).filter(Boolean),
+    );
+    const mediaLeft = allMediaAfter.filter((id) => !preexistingMedia.includes(id));
+    record('test media cleaned up', mediaLeft.length === 0, `${mediaLeft.length} file(s) left`);
 
     record('no console errors overall', errors.length === 0, errors.slice(0, 3).join(' | '));
     // The intentional bad-password POST returns 401 by design.
